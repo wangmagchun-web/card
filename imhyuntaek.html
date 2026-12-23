@@ -133,6 +133,11 @@
   .info li { display: flex; gap: 2.4cqw; min-width: 0; }
   .info b { color: #EF3B24; font-weight: 700; width: 2.6cqw; flex: none; }
   .info a { color: inherit; text-decoration: none; }
+  .info em { font-style: normal; color: #8A8B8E; margin-left: 1.4cqw; }
+  /* 연락처가 4줄일 때 간격만 조금 좁힘 */
+  .card.dense { padding-top: 5.4cqw; padding-bottom: 5cqw; }
+  .card.dense .rule { margin: 3.2cqw 0 2.8cqw; }
+  .card.dense .info { gap: 1.2cqw; }
 
   /* 앞뒷면 뒤집기: 열면 뒷면(사업단 로고)으로 시작해서 앞면으로 넘어옴, 누르면 다시 뒤집힘 */
   .flip { perspective: 1600px; cursor: pointer; }
@@ -192,6 +197,16 @@
     transition: transform .08s ease, filter .15s ease;
   }
   .call span { font-weight: 500; font-size: 16px; opacity: .92; }
+  .call2 {
+    display: flex; align-items: center; gap: 10px;
+    height: 56px; padding: 0 16px 0 10px; border-radius: 12px;
+    background: var(--btn); border: 1px solid var(--btn-line); color: var(--btn-ink);
+    font-size: 16px; font-weight: 700; letter-spacing: -0.01em;
+    text-decoration: none;
+    transition: transform .08s ease, border-color .15s ease;
+  }
+  .call2 .num { margin-left: auto; font-weight: 500; font-size: 15px; color: var(--sub); }
+  .call2:active { transform: scale(.985); border-color: rgba(239,59,36,.45); }
   .call:active { transform: scale(.985); filter: brightness(.94); }
 
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -260,7 +275,7 @@
       <ul class="info">
         <li><b>M</b><a href="tel:010-8972-5058">010-8972-5058</a></li>
         <li><b>E</b><a href="mailto:126203690@meritz.com">126203690@meritz.com</a></li>
-        <li><b>A</b><span>서울특별시 강남구 강남대로 382 메리츠타워</span></li>
+        <li><b>A</b><span>경기도 광명시 디지털로 19 오렌지에비뉴 9층</span></li>
       </ul>
       <div class="shine" aria-hidden="true"></div>
     </article>
@@ -290,13 +305,13 @@
       <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg></span>
       연락처 저장
     </a>
-    <a class="btn rise d5" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EA%B0%95%EB%82%A8%EB%8C%80%EB%A1%9C%20382" target="_blank" rel="noopener">
+    <a class="btn rise d5" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EB%AA%85%EC%8B%9C%20%EB%94%94%EC%A7%80%ED%84%B8%EB%A1%9C%2019" target="_blank" rel="noopener">
       <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
       지도 보기
     </a>
   </div>
 
-  <p class="addr rise d6">메리츠화재 본사 · 서울특별시 강남구 강남대로 382 (역삼동) 메리츠타워 06232</p>
+  <p class="addr rise d6">메리츠화재 광명센터 · 경기도 광명시 디지털로 19 (철산동) 오렌지에비뉴 9층</p>
 </main>
 <script>
 (function () {

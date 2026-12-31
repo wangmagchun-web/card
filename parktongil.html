@@ -135,9 +135,9 @@
   .info a { color: inherit; text-decoration: none; }
   .info em { font-style: normal; color: #8A8B8E; margin-left: 1.4cqw; }
   /* 연락처가 4줄일 때 간격만 조금 좁힘 */
-  .card.dense { padding-top: 5.4cqw; padding-bottom: 5cqw; }
-  .card.dense .rule { margin: 3.2cqw 0 2.8cqw; }
-  .card.dense .info { gap: 1.2cqw; }
+  .card.dense { padding-top: 4.8cqw; padding-bottom: 4.4cqw; }
+  .card.dense .rule { margin: 2.6cqw 0 2.3cqw; }
+  .card.dense .info { gap: .75cqw; font-size: 3.15cqw; }
 
   /* 앞뒷면 뒤집기: 열면 뒷면(사업단 로고)으로 시작해서 앞면으로 넘어옴, 누르면 다시 뒤집힘 */
   .flip { perspective: 1600px; cursor: pointer; }
@@ -205,6 +205,7 @@
     text-decoration: none;
     transition: transform .08s ease, border-color .15s ease;
   }
+  .call2 { white-space: nowrap; }
   .call2 .num { margin-left: auto; font-weight: 500; font-size: 15px; color: var(--sub); }
   .call2:active { transform: scale(.985); border-color: rgba(239,59,36,.45); }
   .call:active { transform: scale(.985); filter: brightness(.94); }
@@ -244,6 +245,8 @@
     .ico { width: 30px; height: 30px; }
     .call { font-size: 17px; }
     .call span { font-size: 15px; }
+    .call2 { font-size: 14px; gap: 8px; padding: 0 12px 0 8px; }
+    .call2 .num { font-size: 13px; }
   }
 </style>
 </head>
@@ -274,9 +277,10 @@
       <div class="rule"></div>
       <ul class="info">
         <li><b>M</b><a href="tel:010-3705-4307">010-3705-4307</a></li>
-        <li><b>T</b><a href="tel:010-4369-2642">010-4369-2642</a><em>업무실장</em></li>
+        <li><b>T</b><a href="tel:02-2680-1330">02-2680-1330</a><em>업무실장</em></li>
+        <li><b>T</b><a href="tel:010-4369-2642">010-4369-2642</a><em>대표매니저 양성훈</em></li>
         <li><b>E</b><a href="mailto:tongil.park@meritz.co.kr">tongil.park@meritz.co.kr</a></li>
-        <li><b>A</b><span>서울특별시 중구 칠패로 28 봉래사옥 15층</span></li>
+        <li><b>A</b><span>경기도 광명시 디지털로 19 오렌지에비뉴 9층</span></li>
       </ul>
       <div class="shine" aria-hidden="true"></div>
     </article>
@@ -293,9 +297,14 @@
     전화 걸기 <span>010-3705-4307</span>
   </a>
 
+  <a class="call2 rise d2" href="tel:02-2680-1330">
+    <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+    업무실장 <span class="num">02-2680-1330</span>
+  </a>
+
   <a class="call2 rise d2" href="tel:010-4369-2642">
     <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-    업무실장 연결 <span class="num">010-4369-2642</span>
+    대표매니저 양성훈 <span class="num">010-4369-2642</span>
   </a>
 
   <div class="grid">
@@ -311,13 +320,13 @@
       <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg></span>
       연락처 저장
     </a>
-    <a class="btn rise d5" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EC%B9%A0%ED%8C%A8%EB%A1%9C%2028" target="_blank" rel="noopener">
+    <a class="btn rise d5" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B4%91%EB%AA%85%EC%8B%9C%20%EB%94%94%EC%A7%80%ED%84%B8%EB%A1%9C%2019" target="_blank" rel="noopener">
       <span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
       지도 보기
     </a>
   </div>
 
-  <p class="addr rise d6">메리츠화재 수도권사업단 · 서울특별시 중구 칠패로 28 (봉래동1가) 메리츠 봉래사옥 15층</p>
+  <p class="addr rise d6">메리츠화재 수도권사업단 · 경기도 광명시 디지털로 19 (철산동) 오렌지에비뉴 9층</p>
 </main>
 <script>
 (function () {

@@ -5,9 +5,11 @@ FN:박통일
 ORG:메리츠화재;수도권사업단
 TITLE:단장
 TEL;TYPE=CELL,VOICE:010-3705-4307
-item1.TEL;TYPE=WORK,VOICE:010-4369-2642
+item1.TEL;TYPE=WORK,VOICE:02-2680-1330
 item1.X-ABLabel:업무실장
+item2.TEL;TYPE=WORK,VOICE:010-4369-2642
+item2.X-ABLabel:대표매니저 양성훈
 EMAIL;TYPE=INTERNET,WORK:tongil.park@meritz.co.kr
-ADR;TYPE=WORK:;메리츠 봉래사옥 15층;칠패로 28;중구;서울특별시;;대한민국
+ADR;TYPE=WORK:;오렌지에비뉴 9층;디지털로 19;광명시;경기도;;대한민국
 URL:https://wangmagchun-web.github.io/card/parktongil.html
 END:VCARD
